@@ -1,0 +1,45 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Streamlit
+.streamlit/
+
+# VS Code workspace settings
+.vscode/
+
+# Local settings and secrets
+.env
+.env.*
+secrets.toml
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup / temporary files
+*.bak
+*.tmp
+*.temp
+app.py.bak
+
+# Logs
+*.log
+
+# Model / data artifacts that should stay local if needed
+# Uncomment if you do NOT want these tracked in git
+# *.joblib
+# *.pkl
+
+# Optional project metadata
+.python-version
